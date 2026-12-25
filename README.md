@@ -1,1 +1,2 @@
-# my-first-repo
+#我的第一个GitHub仓库
+今天迈出了第一步！
